@@ -1,6 +1,5 @@
 Welcome to the django-sspanel wiki!
 
-# 这里是Django_sspanel的Wiki
 Demo: [迷之屋](http://www.ehcozone.club/)
 
 
