@@ -164,6 +164,12 @@ START_PORT = 10000
     $  python manage.py migrate # 通过djang ORM 建立所需数据库表   
     $  python manage.py runserver # 测试项目是否运行
 ```
+6. 创建管理员账号
+```sh
+    $  python manage.py createsuperuser # 按照提示创建即可
+    
+```
+
 如果没有报错，那么恭喜你，这一步你成功了。
 如果报错了，根据信息来慢慢解决。
 
