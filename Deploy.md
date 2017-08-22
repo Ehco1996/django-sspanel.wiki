@@ -100,6 +100,12 @@ Nginx > uwsgi > Django
 
 2. 安装项目所需的第三方包
 ```sh
+    # cent os 需要手动安装mysqlclient
+    $ yum install python36u python36u-devel
+    $ yum install gcc mariadb-devel
+    $ pip3 install mysqlclient
+    
+    # 最后安装其他第三方包
     $ pip install -r requierments.txt 
 ```
 
