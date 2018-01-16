@@ -34,4 +34,4 @@ Django_sspenl 是用django作为后端框架，开发的一个Shadowsocks网络�
 
 ## 部署步骤：
 
-点这里: [部署教程](https://github.com/Ehco1996/django-sspanel/wiki/Deploy)
+点这里: [部署教程](https://github.com/Ehco1996/django-sspanel/wiki/%E9%9D%A2%E6%9D%BF%E9%83%A8%E7%BD%B2)
