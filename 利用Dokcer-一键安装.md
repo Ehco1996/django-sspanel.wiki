@@ -1,0 +1,77 @@
+### 安装docker
+
+根据自己的系统 
+
+安装`docker` 和 `docker-compose`
+
+教程: https://docs.docker.com/install/
+
+### 下载django-sspanel 源码：
+
+`git clone https://github.com/Ehco1996/django-sspanel.git`
+
+
+### 配置信息
+
+`cd django-sspanel`
+
+**所有的配置都在`django-sspanel/configs`里**
+
+``` bash
+├── default
+│   ├── __init__.py
+│   ├── common.py  # django配置 忽略 
+│   ├── cron.py    # 计划任务
+│   ├── db.py      # 数据库
+│   ├── email.py   # 邮箱
+│   └── sites.py   # 站点信息配置
+├── mysqld
+│   └── mysqld_charset.cnf  # mysql docker配置 可以不用管
+├── nginx
+│   └── nginx.example.conf # nginx docker 配置 需要手动配置
+├── development.py # 开发调试用
+└── production.py  # 生产环境配置
+
+```
+
+**每个配置文件都可以根据自己的需求来更改**
+
+详细说一下：`nginx.example.conf`
+
+```nginx
+server
+    {
+     	listen 80;
+        server_name _;  # 这个地方填写你的域名
+        root  /src/django-sspanel;
+
+	location /static
+        {
+	alias  /src/django-sspanel/static; #静态文件地址，js/css
+        expires  12h;
+        }
+
+	location /
+        {
+	include uwsgi_params;
+        uwsgi_pass web:8080;
+        }
+
+        location = /favicon.ico {
+        empty_gif;
+        }   
+
+    }
+```
+
+### 运行项目
+
+```bash
+# 进入项目根目录
+cd django-sspanel  
+
+# 开启程序
+docker-compose up 
+```
+
+访问你的域名吧~
