@@ -1,7 +1,7 @@
 
 ## 可以开启debug模式来帮助我们定位错误
 
-首先编辑 `django-sspanel/simple_setting_product.py`
+首先编辑 `django-sspanel/configs/production.py`
 
 **将DEBUG这个选项改为True**
 
