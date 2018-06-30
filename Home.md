@@ -1,8 +1,5 @@
 Welcome to the django-sspanel wiki!
 
-Demo: [迷之屋](http://www.ehcozone.club/)
-
-
 ## 项目说明
 
 Django_sspenl 是用django作为后端框架，开发的一个Shadowsocks网络分享面板，其具有以下特点：
@@ -15,8 +12,8 @@ Django_sspenl 是用django作为后端框架，开发的一个Shadowsocks网络�
 * 统一完善的后台管理界面
 * 更多特性等待开发和探索....
 
-请移步Telegram交流群，与作者PY交易
-Telegram group : [与作者搞基的传送门](https://t.me/Ehcobreakwa11)
+请移步Telegram交流群
+Telegram group : [传送门](https://t.me/Ehcobreakwa11)
 ## 项目组件
 
 #### 前端框架：
