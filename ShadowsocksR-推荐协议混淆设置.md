@@ -14,6 +14,6 @@
 * 如果使用二重代理，一般你只需要考虑越过防火墙的那一段使用混淆或加强协议，除非为了匿名
 
 ## 总结
-胆子肥可以用： **none - origin - plian**
+胆子肥可以用： **none - origin - plain**
 
 信玄学可以用： **none/rc4 - auth_chain_a - http_simple**
