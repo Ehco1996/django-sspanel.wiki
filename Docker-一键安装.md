@@ -73,5 +73,7 @@ cd django-sspanel
 # 开启程序
 docker-compose up 
 ```
+# 创建超级用户账号
+```docker-compose run web python manage.py createsuperuser
 
 访问你的域名吧~
