@@ -2,10 +2,10 @@ Welcome to the django-sspanel wiki!
 
 ## 项目说明
 
-Django_sspenl 是用django作为后端框架，开发的一个Shadowsocks网络分享面板，其具有以下特点：
+django_sspanel 是用django写的一个Shadowsocks网络分享面板，具有以下特点：
 
-* 轻量级css框架，加载速度有保证
-* 使用最新的版本的Django作为后端，方便升级管理
+* 轻量级css框架
+* 使用最新的版本的Django作为后端
 * 后端支援（shadowsocksr/shadowsocks原版）
 * 注册采用邀请系统，告别不良用户
 * 完善的商品购买逻辑
@@ -24,11 +24,8 @@ Telegram group : [传送门](https://t.me/Ehcobreakwa11)
 
 #### 后端框架：
 
-* Django 1.11 <https://www.djangoproject.com/>
+* Django 2.x <https://www.djangoproject.com/>
 
-#### 第三方组件：
-
-* Qrcode <https://github.com/lincolnloop/python-qrcode>
 
 ## 部署步骤：
 
