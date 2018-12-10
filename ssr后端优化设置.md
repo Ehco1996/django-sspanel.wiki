@@ -6,7 +6,7 @@
 
 如果是ubuntu/centos均可修改`/etc/sysctl.conf`  
 找到fs.file-max这一行，修改其值为1024000，并保存退出。然后执行`sysctl -p`使其生效  
-修改`vi /etc/security/limits.conf`文件，加入  
+修改`nano /etc/security/limits.conf`文件，加入  
 
 ```
 *               soft    nofile           512000
@@ -16,7 +16,7 @@
 **针对centos,还需要修改** `nano /etc/pam.d/common-session`文件， 
 加入 `session required pam_limits.so`
 
-2.修改vi /etc/profile文件，加入
+2.`nano /etc/profile`文件，加入
 `ulimit -SHn 1024000`
 
 然后重启服务器执行`ulimit -n`，查询返回1024000即可。
