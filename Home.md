@@ -26,6 +26,8 @@ Telegram group : [传送门](https://t.me/Ehcobreakwa11)
 
 * Django 2.x <https://www.djangoproject.com/>
 
+**需要注意的是 django>=2.1的版本不支持mysql5.6以下的版本**
+
 
 ## 部署步骤：
 
