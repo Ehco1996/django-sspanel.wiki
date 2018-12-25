@@ -34,7 +34,7 @@ ln -s /bin/true /sbin/sysctl
 
 ### 系统层面
 
-**开启brr加速**
+**开启bbr加速**
 
 推荐使用秋大的一件脚本：
 > https://teddysun.com/489.html
