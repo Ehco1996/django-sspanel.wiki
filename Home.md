@@ -16,19 +16,18 @@ django_sspanel 是用django写的一个Shadowsocks网络分享面板，具有以
 Telegram group : [传送门](https://t.me/Ehcobreakwa11)
 ## 项目组件
 
-#### 前端框架：
 
-* BULMA(布玛) <http://bulma.io/>
+## 部署教程：
 
-* SweetAlert(通知功能) <http://t4t5.github.io/sweetalert/>
-
-#### 后端框架：
-
-* Django 2.x <https://www.djangoproject.com/>
-
-**需要注意的是 django>=2.1的版本不支持mysql5.6以下的版本**
+部署需要vps的支持  
+我推荐 Vultr 家，最便宜的机房2.5美金一个月  
+支持支付宝支付，对于新手来说，拿来练手最合适不过了  
+这里有一个推广链接 ：https://www.vultr.com/?ref=7914717-4F  
+**通过这个链接注册，你能得到50美元的回赠！,而我能得到25美元的回赠**
 
 
-## 部署步骤：
+硬核版: [部署教程](https://github.com/Ehco1996/django-sspanel/wiki/%E9%9D%A2%E6%9D%BF%E9%83%A8%E7%BD%B2)
 
-点这里: [部署教程](https://github.com/Ehco1996/django-sspanel/wiki/%E9%9D%A2%E6%9D%BF%E9%83%A8%E7%BD%B2)
+萌新版: [部署教程](https://github.com/Ehco1996/django-sspanel/wiki/%E9%9D%A2%E6%9D%BF%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B-%E8%90%8C%E6%96%B0%E7%89%88)
+
+Docker版: [部署教程](https://github.com/Ehco1996/django-sspanel/wiki/Docker-%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85)
