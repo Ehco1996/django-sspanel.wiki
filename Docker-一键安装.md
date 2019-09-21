@@ -77,7 +77,7 @@ docker-compose up -d
 docker-compose run web python manage.py collectstatic --noinput
 
 # 创建超级用户账号
-docker-compose run web python manage.py createsuperuser
+docker-compose run web python manage.py create_admin --email "admin@ss.com" --username "admin1" --password "adminadmin"
 ```
 
 访问你的域名吧~
