@@ -76,6 +76,9 @@ docker-compose up -d
 # 收集静态资源
 docker-compose run web python manage.py collectstatic --noinput
 
+# 创建数据库表
+docker-compose run web python manage.py migrate
+
 # 创建超级用户账号
 docker-compose run web python manage.py create_admin --email "admin@ss.com" --username "admin1" --password "adminadmin"
 ```
