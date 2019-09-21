@@ -70,8 +70,11 @@ server
 # 进入项目根目录
 cd django-sspanel  
 
-# 开启程序
-docker-compose up 
+# 开启程序并放在后台运行
+docker-compose up -d
+
+# 收集静态资源
+docker-compose run web python manage.py collectstatic --noinput
 
 # 创建超级用户账号
 docker-compose run web python manage.py createsuperuser
