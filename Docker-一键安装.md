@@ -70,19 +70,19 @@ server
 # 进入项目根目录
 cd django-sspanel  
 
-
-
-# 收集静态资源
-docker-compose run web python manage.py collectstatic --noinput
-
-# 创建数据库表
-docker-compose run web python manage.py migrate
-
-# 创建超级用户账号
-docker-compose run web python manage.py create_admin --email "admin@ss.com" --username "admin1" --password "adminadmin"
-
 # 开启程序并放在后台运行
 docker-compose up -d
+
+# 收集静态资源
+docker-compose run --rm web python manage.py collectstatic --noinput
+
+# 创建数据库表
+docker-compose run --rm web python manage.py migrate
+
+# 创建超级用户账号
+docker-compose run --rm web python manage.py create_admin --email "admin@ss.com" --username "admin1" --password "adminadmin"
+
+
 ```
 
 访问你的域名吧~
