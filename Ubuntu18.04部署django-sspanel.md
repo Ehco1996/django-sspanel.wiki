@@ -217,8 +217,7 @@ service nginx restart
     $  python manage.py migrate # 通过djang ORM 建立所需数据库表   
     $  python manage.py runserver # 测试项目是否运行
     $  python manage.py collectstatic # 收集静态文件
-创建管理员账号
-    $  python manage.py createsuperuser # 按照提示创建即可
+    $  python manage.py create_admin --email "admin@ss.com" --username "admin1" --password "adminadmin" # 创建超级用户账号
 ```
 ### 启动并访问
 * 执行以下命令，启动。
