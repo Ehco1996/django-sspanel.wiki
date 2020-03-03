@@ -6,6 +6,8 @@
 
 教程: https://docs.docker.com/install/
 
+> PS: 2020.03.03测试使用CentOS 8安装，默认情况下docker和firewalld之间有bug会导致容器内不能访问容器外。所以建议不要折腾CentOS 8或者关闭防火墙啥的，使用其它系统吧。
+
 ### 下载django-sspanel 源码：
 
 `git clone https://github.com/Ehco1996/django-sspanel.git`
