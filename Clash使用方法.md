@@ -1,4 +1,9 @@
-# 下载
+# 客户端下载
+
+## IOS-Shadowrocket
+
+appstore中国区已经下架了，如果有其他区可以自己去购买
+如果没有账号可以去淘宝买一个
 
 ## 安卓-ClashForAndroid
 
@@ -20,7 +25,7 @@
 
 下载最新版本的Clash.for.Windows.Setup.exe并安装即可
 
-# 使用
+# 使用教程
 
 ## 一、在网站上复制订阅链接
 
@@ -29,6 +34,26 @@
 ![](https://gist.github.com/sljeff/2687c5f6dca7cf7a4867306ff170aa0a/raw/82b02f7143f0e8de8adea22acd43486205a987f4/u2.png)
 
 ## 二、在客户端粘贴配置
+
+### IOS
+
+打开shadowrocket点右上角的 “+”号
+
+![1](https://user-images.githubusercontent.com/24697284/76173156-b6259280-61d7-11ea-955e-a3f0a3729dab.jpg)
+
+接着点开 “类型” 如下图
+
+![2](https://user-images.githubusercontent.com/24697284/76173157-b887ec80-61d7-11ea-9e75-3a4ed1c165b5.jpg)
+
+接着在类型找到 “ subscribe (订阅) ” 如下图
+
+![3](https://user-images.githubusercontent.com/24697284/76173158-ba51b000-61d7-11ea-801b-2bcb80303759.jpg)
+
+将刚才复制的网址写到url里
+
+![4](https://user-images.githubusercontent.com/24697284/76173160-bc1b7380-61d7-11ea-8de5-58d5eb0651c0.jpg)
+
+最后打开开关就能用了
 
 ### Android
 
