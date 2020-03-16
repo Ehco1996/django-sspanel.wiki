@@ -76,3 +76,5 @@ appstore中国区已经下架了，如果有其他区可以自己去购买
 #### 检查系统代理，需要打开
 
 ![](https://gist.github.com/sljeff/2687c5f6dca7cf7a4867306ff170aa0a/raw/82b02f7143f0e8de8adea22acd43486205a987f4/u4.png)
+
+> Windows用户请注意，UWP应用（包括edge）默认都不会走系统代理的，可以去Clash首页尝试配置一下UWP lookback，把需要的app勾上，但是不一定会生效，或者生效了下次又不生效了等奇怪情况，所以不建议用edge做主力浏览器。
