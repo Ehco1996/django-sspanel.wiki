@@ -1,6 +1,6 @@
 > 本篇教程采用docker来对接，但是如果你不愿意用，原理都是相通的
 
-目前面板支持**三种后端节点**
+目前面板支持**2种后端节点**
 
 * V2ray vmess  https://github.com/Ehco1996/v2scar
 * V2ray relay (中转节点)  https://github.com/v2ray/v2ray-core
@@ -25,8 +25,8 @@
 
 4. 克隆或下载aioshadowsocks
   * `git clone https://github.com/Ehco1996/aioshadowsocks.git`
-  * 编辑 `docker-compose.yml` 并将对接地址复制到文件的 `SS_API_ENDPOINT`字段 
-  
+  * 编辑 `docker-compose.yml` 并将对接地址复制到文件的 `SS_API_ENDPOINT`字段
+
   比如：
 
 ```yml
@@ -53,7 +53,7 @@ services:
     working_dir: /src/aioshadowsocks
     command: python server.py
 ```
-  
+
   5. 启动ss程序 `docker-compose up`
 
 对接完成了，更多参数和配置详情请点进[项目](https://github.com/Ehco1996/aioshadowsocks)里看

@@ -1,6 +1,6 @@
 ### 安装docker
 
-根据自己的系统 
+根据自己的系统
 
 安装`docker` 和 `docker-compose`
 
@@ -22,7 +22,7 @@
 ``` bash
 ├── default
 │   ├── __init__.py
-│   ├── common.py  # django配置 忽略 
+│   ├── common.py  # django配置 忽略
 │   ├── cron.py    # 计划任务
 │   ├── db.py      # 数据库
 │   ├── email.py   # 邮箱
@@ -61,7 +61,7 @@ server
 
         location = /favicon.ico {
         empty_gif;
-        }   
+        }
 
     }
 ```
@@ -70,7 +70,7 @@ server
 
 ```bash
 # 进入项目根目录
-cd django-sspanel  
+cd django-sspanel
 
 # 收集静态资源
 docker-compose run --rm web python manage.py collectstatic --noinput
