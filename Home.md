@@ -30,4 +30,4 @@ Telegram group : [传送门](https://t.me/Ehcobreakwa11)
 面板部署教程: [部署教程](https://github.com/Ehco1996/django-sspanel/wiki/Docker-%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85)
 
 
-后端部署教程：
+后端部署教程：[部署教程](https://github.com/Ehco1996/django-sspanel/wiki/V2ray%E5%90%8E%E7%AB%AF%E5%AF%B9%E6%8E%A5%E6%95%99%E7%A8%8B)
