@@ -44,7 +44,7 @@
 server
     {
      	listen 80;
-        server_name _;  # 这个地方填写你的域名
+        server_name _;  # 这个地方填写你的域名或者你的ip
         root  /src/django-sspanel;
 
 	location /static
@@ -80,6 +80,10 @@ docker-compose run --rm web python manage.py migrate
 
 # 创建超级用户账号
 docker-compose run --rm web python manage.py create_admin --email "admin@ss.com" --username "admin1" --password "adminadmin"
+
+
+# 关闭刚才创建的脚本服务
+docker-compose down
 
 # 开启程序并放在后台运行
 docker-compose up -d
