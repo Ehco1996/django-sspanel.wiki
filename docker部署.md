@@ -72,6 +72,12 @@ server
 # 进入项目根目录
 cd django-sspanel
 
+# 复制环境变量文件
+cp .env.sample .env
+
+# 将你的自定义配置写在里面
+vim .env
+
 # 收集静态资源
 docker-compose run --rm web python manage.py collectstatic --noinput
 
