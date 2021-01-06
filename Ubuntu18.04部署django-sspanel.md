@@ -226,17 +226,6 @@ uwsgi uwsgi.ini
 ```
 * 访问`http://ip/`,即可看到网页。
 
-## 设置crontab任务
-```
-python manage.py crontab add
-``
-
-
-
-
-
-
-
 ## 参考：
 * [pyenv快速入门 - 简书](https://www.jianshu.com/p/f15cb9571cab)
 * [MySQL删除数据库（DROP DATABASE语句）](http://c.biancheng.net/view/2415.html)
