@@ -226,6 +226,14 @@ uwsgi uwsgi.ini
 ```
 * 访问`http://ip/`,即可看到网页。
 
+### worker（同步数据）
+
+`celery -A apps worker -l info`
+
+### beat（定时任务）
+
+`celery -A apps beat -l info`
+
 ## 参考：
 * [pyenv快速入门 - 简书](https://www.jianshu.com/p/f15cb9571cab)
 * [MySQL删除数据库（DROP DATABASE语句）](http://c.biancheng.net/view/2415.html)
