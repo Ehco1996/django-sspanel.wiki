@@ -2,7 +2,7 @@
 
 根据自己的系统
 
-安装`docker` 和 `docker-compose`
+安装 `docker` 和 `docker-compose`
 
 教程: https://docs.docker.com/install/
 
@@ -10,14 +10,13 @@
 
 ### 下载django-sspanel 源码：
 
-`git clone https://github.com/Ehco1996/django-sspanel.git`
-
+ `git clone https://github.com/Ehco1996/django-sspanel.git`
 
 ### 配置信息
 
-`cd django-sspanel`
+ `cd django-sspanel`
 
-**所有的配置都在`django-sspanel/configs`里**
+**所有的配置都在 `django-sspanel/configs` 里**
 
 ``` bash
 ├── default
@@ -38,9 +37,9 @@
 
 **每个配置文件都可以根据自己的需求来更改**
 
-详细说一下：`nginx.example.conf`
+详细说一下： `nginx.example.conf`
 
-```nginx
+``` nginx
 server
     {
      	listen 80;
@@ -68,7 +67,7 @@ server
 
 ### 运行项目
 
-```bash
+``` bash
 # 进入项目根目录
 cd django-sspanel
 
@@ -86,7 +85,6 @@ docker-compose run --rm web python manage.py migrate
 
 # 创建超级用户账号
 docker-compose run --rm web python manage.py create_admin --email "admin@ss.com" --username "admin1" --password "adminadmin"
-
 
 # 关闭刚才创建的脚本服务
 docker-compose down

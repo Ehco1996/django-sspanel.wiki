@@ -14,8 +14,8 @@ django_sspanel 是用django写的一个Shadowsocks网络分享面板，具有以
 
 请移步Telegram交流群
 Telegram group : [传送门](https://t.me/Ehcobreakwa11)
-## 项目组件
 
+## 项目组件
 
 ## 教程：
 
@@ -23,11 +23,8 @@ Telegram group : [传送门](https://t.me/Ehcobreakwa11)
 我推荐 Vultr 家，最便宜的机房2.5美金一个月  
 支持支付宝支付，对于新手来说，拿来练手最合适不过了  
 这里有一个推广链接 ：https://www.vultr.com/?ref=7914717-4F  
-**通过这个链接注册，你能得到50美元的回赠！,而我能得到25美元的回赠**
-
-
+**通过这个链接注册，你能得到50美元的回赠！, 而我能得到25美元的回赠**
 
 面板部署教程: [部署教程](https://github.com/Ehco1996/django-sspanel/wiki/docker%E9%83%A8%E7%BD%B2)
-
 
 后端部署教程：[部署教程](https://github.com/Ehco1996/django-sspanel/wiki/V2ray%E5%90%8E%E7%AB%AF%E5%AF%B9%E6%8E%A5%E6%95%99%E7%A8%8B)
