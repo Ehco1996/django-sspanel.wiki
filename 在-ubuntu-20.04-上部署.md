@@ -190,3 +190,49 @@ mysql> exit
 
 ```
 
+### 修改 nginx 配置并重新加载
+修改 `/etc/nginx/conf.d/djsspanel.conf` 文件，命令是
+```
+vi /etc/nginx/conf.d/djsspanel.conf
+```
+替换成以下内容，注意，你得用你自己的域名取代那个字符串 `your_site_name_dot_com`。
+而 nginx 的反向代理设置中，让 nginx 试图连接的是本机 `8002` 端口。
+
+```
+    server {
+        listen 1443 ssl;
+        listen [::]:1443 ssl;
+        ssl_certificate       /djsspanel_cert/full_chained_cert.pem;
+        ssl_certificate_key   /djsspanel_cert/private_key.pem;
+        ssl_protocols         TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers           HIGH:!aNULL:!MD5;
+
+        # 服务器的 ip 或 名称
+        server_name  your_site_name_dot_com;
+
+        # 配置字符类型
+        charset utf-8;
+        client_max_body_size 100M;
+
+        access_log /tmp/bonker.log;
+
+        # 反向代理设置，注意 nginx 试图连接的是本机 8002 端口。
+        location / {
+            proxy_pass         http://localhost:8002/;
+            proxy_redirect     off;
+
+            proxy_set_header   Host              $http_host;
+            proxy_set_header   X-Real-IP         $remote_addr;
+            proxy_set_header   X-Forwarded-For   $proxy_add_x_forwarded_for;
+        }
+    }
+
+    server {
+        listen 80 default_server;
+        listen [::]:80 default_server;
+        server_name localhost;
+        index index.html index.htm index.nginx-debian.html;
+        root  /temp_site;
+    }
+
+```
