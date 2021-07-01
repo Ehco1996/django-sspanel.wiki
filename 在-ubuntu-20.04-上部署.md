@@ -17,7 +17,7 @@ pip3 install virtualenv
 ```
 
 ## 创建临时站点文件夹
-这是为下一步申请 TLS 证书作准备的。
+这是为下一步申请 TLS 证书作准备的。临时站点文件夹为 `/temp_site`。
 ```
 # 删掉 nginx 默认的站点配置文件 default
 rm -rf /etc/nginx/sites-enabled/default
