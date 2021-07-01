@@ -75,3 +75,20 @@ cat intermediate.pem root.pem > full_chained_cert.pem
 
 cd ${org_pwd}
 ```
+
+
+## 安装配置 Django-sspanel
+
+### 下载源代码
+```
+mkdir /django-sspanel && cd /django-sspanel
+git clone https://github.com/Ehco1996/django-sspanel.git `pwd`
+cp .env.sample .env
+```
+这里，源代码已经就位，环境变量文件 `.env` 也准备好了，下一步我们来编辑这个文件。
+
+### 编辑 .env 文件
+```
+vi .env
+```
+
