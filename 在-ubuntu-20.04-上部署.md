@@ -92,6 +92,42 @@ cp .env.sample .env
 vi .env
 ```
 如下图，请认真填写这三个值。我这里 mysql 的 用户名 和 密码 分别是 djsspanel 和 djsspanel_pass ，请一定要使用你自己的。
+改好以后保存退出 vi。
 
 ![image](https://user-images.githubusercontent.com/30760636/124065902-42616600-da6a-11eb-8c71-d9df3e541e08.png)
 
+### 创建环境变量加载模块
+创建名为 `load_env.py` 的模块文件，内容如下
+```python
+import re, os
+
+# 读取的 str 转换为字典
+def file_to_dict( file_path ):
+    res = {}
+    with open( file_path, "r" ) as text:
+        for line in text:
+            line.strip()
+            if line[0] == '#' :
+                continue
+            index = line.find('#')
+            if index != -1 :
+                line = line[:index]
+            str_list = line.split('=')
+            if len(str_list) != 2 :
+                continue
+            res[ str_list[0].strip() ] = str_list[1].strip()
+    for key, value in res.items() :
+        m = re.search('^\${(\s|\w)+}$', value)
+        if m == None :
+            continue
+        begin, end = m.span()
+        key2 = value[begin+2:end-1].strip()
+        if key2 in res :
+            res[key] = res[key2]
+    return res
+
+dic = file_to_dict('.env')
+for key, value in dic.items() :
+    os.environ[key] = value
+
+```
