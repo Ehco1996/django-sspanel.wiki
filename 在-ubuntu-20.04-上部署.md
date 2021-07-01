@@ -1,21 +1,44 @@
 ## 前置条件
-- 域名 一个。可以在 https://freenom.com 上申请一个免费域名。至于怎么操作，怎么避免踩坑，请自行 Google。
-- 具备公网 IP 的主机一台。该主机的操作系统必须是 ubuntu 20.04 或以上。可自行购置。
+- 站点 **域名** 一个。可以在 https://freenom.com 上申请一个免费域名。至于怎么操作，怎么避免踩坑，请自行 Google。
+- 具备公网 IP 的 **主机** 一台。该主机的操作系统必须是 ubuntu 20.04 或以上。可自行购置。
 
 ## 安装 nginx 和 mysql
 ```bash
 apt update -y
 apt upgrade -y
-apt install -y nginx-extras mysql-server libmysqlclient-dev python3 python-is-python3 git
+apt install -y nginx-extras mysql-server libmysqlclient-dev python3 python-is-python3 openssl libssl-dev curl git
 pip3 install virtualenv
 ```
 
+## 创建临时站点文件夹
+这是为下一步申请 TLS 证书作准备的。
+```
+mkdir -p /temp_site/.well-known/acme-challenge/
+
+```
+
+
 ## 获取 TLS 证书
-从 [https://letsencrypt.org/](https://letsencrypt.org/) 网站取得 TLS 证书，把它放入 `/djsspanel` 文件夹内，证书文件名 `full_chained_cert.pem`, 私钥文件名 `private_key.pem`。
+从 [https://letsencrypt.org/](https://letsencrypt.org/) 网站取得 TLS 证书。
+
+把它放入 `/djsspanel_cert` 文件夹内，证书文件名 `full_chained_cert.pem`, 私钥文件名 `private_key.pem`。
 
 ```bash
+org_pwd=`pwd`
 
+mkdir /djsspanel_cert
+cd /djsspanel_cert
+openssl genrsa 4096 > account.key
+openssl genrsa 4096 > private_key.pem
 
-/myproject_cert/full_chained_cert.pem
-/myproject_cert/private_key.pem;
+openssl req -new -sha256 -key private_key.pem -subj "/" -reqexts SAN -config <( cat /etc/ssl/openssl.cnf <(printf "[SAN]\nsubjectAltName=DNS:your_site_name_dot_com")) > domain.csr
+
+curl -L https://raw.githubusercontent.com/diafygi/acme-tiny/master/acme_tiny.py -o acme_tiny.py
+python acme_tiny.py --account-key ./account.key --csr ./domain.csr --acme-dir /temp_site/.well-known/acme-challenge/ > ./signed.crt
+wget -O - https://letsencrypt.org/certs/lets-encrypt-x3-cross-signed.pem > intermediate.pem
+cat signed.crt intermediate.pem > full_chained_cert.pem
+wget -O - https://letsencrypt.org/certs/isrgrootx1.pem > root.pem
+cat intermediate.pem root.pem > full_chained_cert.pem
+
+cd ${org_pwd}
 ```
