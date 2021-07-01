@@ -183,11 +183,9 @@ mysql  # 或者命令 mysql -u root -p
 
 # 以下是在 mysql 环境里操作
 mysql> CREATE DATABASE sspanel;
-mysql> use sspanel;
-mysql> source /var/www/sspanel/sql/glzjin_all.sql;
+mysql> CREATE USER 'djsspanel'@'localhost' IDENTIFIED BY 'djsspanel_pass';
+mysql> GRANT ALL PRIVILEGES ON *.* TO 'djsspanel'@'localhost' WITH GRANT OPTION;
 mysql> exit
 
-CREATE USER 'sspanel'@'localhost' IDENTIFIED BY 'password';
-GRANT ALL PRIVILEGES ON *.* TO 'sspanel'@'localhost' WITH GRANT OPTION;
 ```
 
