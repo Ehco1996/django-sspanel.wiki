@@ -263,7 +263,7 @@ python3 manage.py migrate
 # 创建超级用户账号
 python3 manage.py create_admin --email "admin@ss.com" --username "admin1" --password "adminadmin"
 
-# 网站启动
+# 网站启动，监听的是 8002 端口，与 nginx 配置文件一致。
 python3 manage.py runserver 0.0.0.0:8002
 
 ```
