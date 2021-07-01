@@ -177,6 +177,17 @@ pip-upgrader==1.4.15
 
 ```
 
+### 创建 MySQL 用户账户和数据库
+```
+mysql  # 或者命令 mysql -u root -p
 
+# 以下是在 mysql 环境里操作
+mysql> CREATE DATABASE sspanel;
+mysql> use sspanel;
+mysql> source /var/www/sspanel/sql/glzjin_all.sql;
+mysql> exit
 
+CREATE USER 'sspanel'@'localhost' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON *.* TO 'sspanel'@'localhost' WITH GRANT OPTION;
+```
 
