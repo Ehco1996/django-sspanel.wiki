@@ -7,7 +7,7 @@
 - 将 **域名** 和这个主机的 **IP** 关联上，即 域名 的 DNS 解析指向本主机的 IP。
 
 
-## 安装 nginx 和 mysql
+## 安装 nginx 和 mysql 等
 
 ```bash
 apt update -y
