@@ -52,7 +52,7 @@ nginx
 
 以下命令将在 `/djsspanel_cert` 文件夹内生成证书，证书文件名 `full_chained_cert.pem`, 私钥文件名 `private_key.pem`。
 注意，有个命令里的 `your_site_name_dot_com` 字符串请替换成你的域名。
-可以将这一堆命令保存成一个 `bash` 文件如 `a.sh`，然后用 `bash a.sh` 执行。
+可以将这一堆命令保存成一个 `bash` 文件如 `a.sh`，然后用 `bash a.sh` 命令 一次性 执行完毕。
 
 ```bash
 org_pwd=`pwd`
