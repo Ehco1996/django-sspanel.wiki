@@ -6,5 +6,5 @@
 ```
 apt update -y
 apt upgrade -y
-apt install -y nginx-extras mysql-server python3 python-is-python3 git
+apt install -y nginx-extras mysql-server libmysqlclient-dev python3 python-is-python3 git
 ```
