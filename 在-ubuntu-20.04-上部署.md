@@ -238,3 +238,34 @@ vi /etc/nginx/conf.d/djsspanel.conf
 ```
 保存退出后，最好用 `nginx -t` 命令检查一下看有没有错误，无误以后再以 `systemctl restart nginx` 命令重新加载 nginx 服务使得修改生效。
 
+### 启动站点
+经过艰难跋涉，我们终于就要抵达旅程的终点。我们进行最后一哆嗦。
+```
+# 运行 screen 命令创建 sspanel 会话，
+# 这样即使你意外断开与这主机的网络连接，当前正在运行的程序也不会被系统杀死。
+screen -R sspanel
+
+# 创建相对隔离的 python 虚拟环境
+virtualenv --python=python3 venv
+
+# 启动 python 虚拟环境
+source venv/bin/activate
+
+# 在虚拟环境中安装 网站运行需要的依赖组件包
+pip install -r requirements.txt
+
+# 收集静态资源
+python3 manage.py collectstatic --noinput
+
+# 创建数据库表
+python3 manage.py migrate
+
+# 创建超级用户账号
+python3 manage.py create_admin --email "admin@ss.com" --username "admin1" --password "adminadmin"
+
+# 网站启动
+python3 manage.py runserver 0.0.0.0:8002
+
+```
+
+到这里，你可以打开浏览器输入你的网址访问了。注意是 https 的哟。
