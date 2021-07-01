@@ -96,7 +96,7 @@ vi .env
 
 ![image](https://user-images.githubusercontent.com/30760636/124065902-42616600-da6a-11eb-8c71-d9df3e541e08.png)
 
-### 创建环境变量加载模块
+### 创建环境变量加载模块 load_env
 创建名为 `load_env.py` 的模块文件，内容如下
 ```python
 import re, os
