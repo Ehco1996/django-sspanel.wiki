@@ -236,3 +236,5 @@ vi /etc/nginx/conf.d/djsspanel.conf
     }
 
 ```
+保存退出后，最好用 `nginx -t` 命令检查一下看有没有错误，无误以后再以 `systemctl restart nginx` 命令重新加载 nginx 服务使得修改生效。
+
