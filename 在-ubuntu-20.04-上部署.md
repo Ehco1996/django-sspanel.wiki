@@ -200,8 +200,8 @@ vi /etc/nginx/conf.d/djsspanel.conf
 
 ```
     server {
-        listen 1443 ssl;
-        listen [::]:1443 ssl;
+        listen 443 ssl;
+        listen [::]:443 ssl;
         ssl_certificate       /djsspanel_cert/full_chained_cert.pem;
         ssl_certificate_key   /djsspanel_cert/private_key.pem;
         ssl_protocols         TLSv1 TLSv1.1 TLSv1.2;
