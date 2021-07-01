@@ -6,7 +6,7 @@
 ```bash
 apt update -y
 apt upgrade -y
-apt install -y nginx-extras mysql-server libmysqlclient-dev python3 python-is-python3 openssl libssl-dev curl git
+apt install -y nginx-extras mysql-server libmysqlclient-dev python3 python-is-python3 openssl libssl-dev curl wget git
 pip3 install virtualenv
 ```
 
