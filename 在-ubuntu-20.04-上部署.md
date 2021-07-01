@@ -131,3 +131,21 @@ for key, value in dic.items() :
     os.environ[key] = value
 
 ```
+
+### 修改源代码以加载 load_env 模块
+打开 manage.py 文件，做如下修改
+```python
+#!/usr/bin/env python
+import os
+import sys
+
+if __name__ == "__main__":
+    import load_env  # 这里加载！！！
+    os.environ.setdefault("DJANGO_SETTINGS_MODULE", "configs")
+    try:
+        from django.core.management import execute_from_command_line
+    except ImportError:
+        # The above import may fail for some other reason. Ensure that the
+        # issue is really that Django is missing to avoid masking other
+        # exceptions on Python 2.
+```
