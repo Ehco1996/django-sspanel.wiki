@@ -1,9 +1,14 @@
 ## 前置条件
-- 站点 **域名** 一个。可以在 https://freenom.com 上申请一个免费域名，本文以 `your_site_name_dot_com` 代指。至于怎么操作，怎么避免踩坑，请自行 Google。
+
+- 站点 **域名** 一个。可以在 https://freenom.com/ 上申请一个免费域名，本文以 `your_site_name_dot_com` 代指。至于怎么操作，怎么避免踩坑，请自行 Google。
+
 - 具备公网 IP 的 **主机** 一台。该主机的操作系统必须是 ubuntu 20.04 或以上。可自行购置。
+
 - 将 **域名** 和这个主机的 **IP** 关联上，即 域名 的 DNS 解析指向本主机的 IP。
 
+
 ## 安装 nginx 和 mysql
+
 ```bash
 apt update -y
 apt upgrade -y
@@ -14,7 +19,30 @@ pip3 install virtualenv
 ## 创建临时站点文件夹
 这是为下一步申请 TLS 证书作准备的。
 ```
+# 删掉 nginx 默认的站点配置文件
+rm -rf /etc/nginx/sites-enabled/default
+
+# 创建临时站点文件夹 和 证书认证子文件夹
 mkdir -p /temp_site/.well-known/acme-challenge/
+
+# 全新创建 nginx 站点配置文件 djsspanel.conf
+rm -rf /etc/nginx/conf.d/*
+cat > /etc/nginx/conf.d/djsspanel.conf <<EOF
+    server {
+        listen 80 default_server;
+        listen [::]:80 default_server;
+        server_name localhost;
+        index index.html index.htm index.nginx-debian.html;
+        root  /temp_site;
+    }
+EOF
+
+# 检查 配置文件是否有错
+nginx -t
+
+# 让 nginx 以新的配置文件重新加载
+nginx -s stop
+nginx
 
 ```
 
