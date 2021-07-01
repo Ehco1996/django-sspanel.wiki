@@ -252,7 +252,7 @@ virtualenv --python=python3 venv
 source venv/bin/activate
 
 # 在虚拟环境中安装 网站运行需要的依赖组件包
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 
 # 收集静态资源
 python3 manage.py collectstatic --noinput
