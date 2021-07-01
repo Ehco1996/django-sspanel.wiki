@@ -177,8 +177,8 @@ pip-upgrader==1.4.15
 
 ```
 
-### 创建 MySQL 用户账户和数据库
-用 root 账号登录 MySQL 系统后，创建了数据库 `sspanel` 以及新账号 `djsspanel` 和密码 `djsspanel_pass`, 把各种权限给了新账号，然后退出。
+### 在 MySQL 内创建用户账户和数据库
+用 root 账号登录 MySQL 系统后，创建数据库 `sspanel` 以及新账号 `djsspanel` 和密码 `djsspanel_pass`（账号和密码请用你自己的）, 把各种权限给了新账号，然后退出。
 ```
 mysql  # 或者命令 mysql -u root -p
 
