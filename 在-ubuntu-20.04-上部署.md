@@ -12,14 +12,14 @@
 ```bash
 apt update -y
 apt upgrade -y
-apt install -y nginx-extras mysql-server libmysqlclient-dev python3 python-is-python3 openssl libssl-dev curl wget git
+apt install -y nginx-extras mysql-server libmysqlclient-dev python3 python-is-python3 openssl libssl-dev curl wget git screen
 pip3 install virtualenv
 ```
 
 ## 创建临时站点文件夹
 这是为下一步申请 TLS 证书作准备的。
 ```
-# 删掉 nginx 默认的站点配置文件
+# 删掉 nginx 默认的站点配置文件 default
 rm -rf /etc/nginx/sites-enabled/default
 
 # 创建临时站点文件夹 和 证书认证子文件夹
@@ -50,7 +50,9 @@ nginx
 ## 获取 TLS 证书
 从 [https://letsencrypt.org/](https://letsencrypt.org/) 网站取得 TLS 证书。
 
-把它放入 `/djsspanel_cert` 文件夹内，证书文件名 `full_chained_cert.pem`, 私钥文件名 `private_key.pem`。
+以下命令将在 `/djsspanel_cert` 文件夹内生成证书，证书文件名 `full_chained_cert.pem`, 私钥文件名 `private_key.pem`。
+注意，有个命令里的 `your_site_name_dot_com` 字符串请替换成你的域名。
+可以将这一堆命令保存成一个 `bash` 文件如 `a.sh`，然后用 `bash a.sh` 执行。
 
 ```bash
 org_pwd=`pwd`
