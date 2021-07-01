@@ -152,7 +152,7 @@ if __name__ == "__main__":
 
 ### 创建模块依赖文件 requirements.txt
 用 vi 创建 requirements.txt 文件，内容如下
-```
+```text
 Django==3.2
 django-anymail==8.2
 django-countries==7.1
