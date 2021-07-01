@@ -91,4 +91,7 @@ cp .env.sample .env
 ```
 vi .env
 ```
+如下图，请认真填写这三个值。我这里 mysql 的 用户名 和 密码 分别是 djsspanel 和 djsspanel_pass ，请一定要使用你自己的。
+
+![image](https://user-images.githubusercontent.com/30760636/124065902-42616600-da6a-11eb-8c71-d9df3e541e08.png)
 
