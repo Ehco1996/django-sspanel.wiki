@@ -50,7 +50,7 @@ nginx
 ## 获取 TLS 证书
 从 [https://letsencrypt.org/](https://letsencrypt.org/) 网站取得 TLS 证书。
 
-以下命令将在 `/djsspanel_cert` 文件夹内生成证书，证书文件名 `full_chained_cert.pem`, 私钥文件名 `private_key.pem`。
+以下命令将在 `/djsspanel_cert` 文件夹内生成证书，证书文件名 `chained_cert.pem`, 私钥文件名 `private_key.pem`。
 
 注意，有个命令里的 `your_site_name_dot_com` 字符串请替换成你的域名。
 
@@ -69,7 +69,7 @@ openssl req -new -sha256 -key private_key.pem -subj "/" -reqexts SAN -config <( 
 curl -L https://raw.githubusercontent.com/diafygi/acme-tiny/master/acme_tiny.py -o acme_tiny.py
 python acme_tiny.py --account-key ./account.key --csr ./domain.csr --acme-dir /temp_site/.well-known/acme-challenge/ > ./signed.crt
 wget -O - https://letsencrypt.org/certs/lets-encrypt-x3-cross-signed.pem > intermediate.pem
-cat signed.crt intermediate.pem > full_chained_cert.pem
+cat signed.crt intermediate.pem > chained_cert.pem
 wget -O - https://letsencrypt.org/certs/isrgrootx1.pem > root.pem
 cat intermediate.pem root.pem > full_chained_cert.pem
 
@@ -202,7 +202,7 @@ vi /etc/nginx/conf.d/djsspanel.conf
     server {
         listen 443 ssl;
         listen [::]:443 ssl;
-        ssl_certificate       /djsspanel_cert/full_chained_cert.pem;
+        ssl_certificate       /djsspanel_cert/chained_cert.pem;
         ssl_certificate_key   /djsspanel_cert/private_key.pem;
         ssl_protocols         TLSv1 TLSv1.1 TLSv1.2;
         ssl_ciphers           HIGH:!aNULL:!MD5;
