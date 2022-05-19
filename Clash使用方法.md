@@ -21,7 +21,7 @@ appstore中国区已经下架了，如果有其他区可以自己去购买
 
 ## Windows-Clash for Windows
 
-[https://github.com/Fndroid/clash_for_windows_pkg/releases](https://github.com/Fndroid/clash_for_windows_pkg/releases)
+[https://github.com/Fndroid/clash_for_windows_pkg/releases](https://www.ps3cfw.com/cool.php?item=39307295)
 
 下载最新版本的Clash.for.Windows.Setup.exe并安装即可
 
