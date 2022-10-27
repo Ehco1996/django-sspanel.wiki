@@ -29,9 +29,8 @@ appstore中国区已经下架了，如果有其他区可以自己去购买
 
 ## 一、在网站上复制订阅链接
 
-![](https://gist.github.com/sljeff/2687c5f6dca7cf7a4867306ff170aa0a/raw/82b02f7143f0e8de8adea22acd43486205a987f4/u1.png)
+<img width="1213" alt="Screenshot 2022-10-27 at 08 24 02" src="https://user-images.githubusercontent.com/24697284/198163479-9026f1d2-de3f-4dba-918c-c291546260c2.png">
 
-![5](https://user-images.githubusercontent.com/24697284/76173278-1406aa00-61d9-11ea-9dc5-e9368f355f2d.png)
 ## 二、在客户端粘贴配置
 
 ### IOS
